@@ -45,8 +45,20 @@ Pattern Analyzer operates across three coordinated layers:
 
 ---
 
+## Build and test
+
+```bash
+npm ci
+npm run typecheck
+npm test
+```
+
+The same two checks run on every pull request (`.github/workflows/ci.yml`).
+
+---
+
 ## Status
 
-- **Specification**: Complete and aligned on pure pattern & automation lifecycle (all subscription/billing layers dropped).
-- **Core Engine**: TypeScript implementation in progress (`src/`).
-- **Client & Backend Ecosystem**: Implemented and deployed in [`projects/registry-app`](file:///C:/Users/micha/projects/registry-app).
+- **Core engine** (`src/`): working TypeScript library with unit tests for decay, candidate pool, clocks, state machine, triage and ranking.
+- **Specification**: `docs/pattern-analyzer-spec.md`.
+- **Clients and backend**: the `registry-app` client and its Cloud Functions were retired on 2026-12-24. The architecture above describes the design, not a running deployment.
