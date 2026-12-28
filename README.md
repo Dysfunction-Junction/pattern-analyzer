@@ -60,4 +60,4 @@ npm run check
 
 - **Core engine** (`src/`): working TypeScript library with unit tests for decay, candidate pool, clocks, state machine, triage and ranking.
 - **Specification**: `docs/pattern-analyzer-spec.md`.
-- **Clients and backend**: the `registry-app` client and its Cloud Functions were retired on 2026-12-24. The architecture above describes the design, not a running deployment.
+- **Clients and backend**: the `registry-app` client and its Cloud Functions were retired on 2026-12-24, and the desktop heartbeat (`tool-registry-heartbeat`) on 2026-12-28. The architecture above describes the design, not a running deployment.

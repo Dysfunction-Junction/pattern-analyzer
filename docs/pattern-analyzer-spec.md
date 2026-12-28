@@ -15,7 +15,7 @@ The architecture comprises three coordinated layers:
 1. **Perception Layer (Sensory & Telemetry)**
    - **Native Usage Collector** (`com.registry.collector`): Runs lightweight background `WorkManager` workers polling Android's `UsageStatsManager` for app dwell times, frequencies, and temporal usage distributions.
    - **Contextual Coach** (`com.registry.coach`): Monitors foreground window switches via an `AccessibilityService`. When a high-friction dwell or repetitive transition is detected, it runs an on-device **Gemini Nano** evaluator to identify task gaps while preserving strict privacy.
-   - **Desktop Activity Heartbeat** (`tool-registry-heartbeat`): Observes desktop activity and long-term memory (Pieces LTM) to identify cross-platform workflow patterns.
+   - **Desktop Activity Heartbeat** (`tool-registry-heartbeat`, retired 2026-12-28): Observes desktop activity and long-term memory (Pieces LTM) to identify cross-platform workflow patterns.
 
 2. **Pattern Analyzer Lifecycle Engine (Core Evaluation)**
    - Maintains O(1) memory aggregate counters at Tier 0 (`Observed`).
