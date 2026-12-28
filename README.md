@@ -49,11 +49,10 @@ Pattern Analyzer operates across three coordinated layers:
 
 ```bash
 npm ci
-npm run typecheck
-npm test
+npm run check
 ```
 
-The same two checks run on every pull request (`.github/workflows/ci.yml`).
+`npm run check` runs the type check and then the tests. The same command runs on every pull request (`.github/workflows/ci.yml`).
 
 ---
 
